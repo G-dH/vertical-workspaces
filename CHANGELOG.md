@@ -2,6 +2,7 @@
 ### v51.5 (2026-11-??)
 **Fixed:**
 - First gesture after startup to the Desktop state opened App Grid instead of Overview
+- Overview space allocation issues when using the Simple Taskbar extension (#337)
 
 
 ### v51.4 (2026-11-07)
