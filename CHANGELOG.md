@@ -1,9 +1,11 @@
 ## Changelog:
-### v51.5 (2026-11-??)
+### v51.5 (2026-12-06)
 **Fixed:**
 - First gesture after startup to the Desktop state opened App Grid instead of Overview
 - Overview space allocation issues when using the Simple Taskbar extension ([#337](https://github.com/G-dH/vertical-workspaces/issues/337))
 - Broken workspace thumbnails behavior on secondary monitors with certain settings combinations ([#345](https://github.com/G-dH/vertical-workspaces/issues/345))
+- Potential crashes when using keyboard in the App Grid view on GNOME 51 ([#347](https://github.com/G-dH/vertical-workspaces/issues/347))
+- Some minor errors
 
 
 ### v51.4 (2026-11-07)
